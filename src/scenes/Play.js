@@ -50,7 +50,7 @@ class Play extends Phaser.Scene {
 
         this.time_left = game.settings.gameTimer
         this.time_bon = 50000
-        this.time_pen = 200000000
+        this.time_pen = 20000
 
         this.ui = this.add.text(borderUIsize*9, borderUIsize*2, 'FIRE', scoreConfig)
         this.scoreLeft = this.add.text(borderUIsize + borderPadding, borderUIsize + borderPadding * 2, `${this.p1Score}`, scoreConfig)
