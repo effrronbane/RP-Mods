@@ -1,9 +1,9 @@
-//Name:
-//Title:
-//Time:
+//Name:Gustavo Gutierrez
+//Title:Rocket Patrol Domed
+//Time:4 hours
 //Mods: Smaller and faster ships(5), new title screen(3), new tile sprite (1)
 // players can move after firing (1), old fire UI(1), music(1), random explosion (3),
-//time add or lost(5)
+//time add or lost(5) total (20)
 
 let config = {
     type: Phaser.AUTO,
